@@ -1,4 +1,4 @@
-Welcome to the valentina.cupac wiki!
+The following is the list of the practical programming tasks for introductory Java programming. In each task, you can see both the descriptions as well as group code review comments. Before submitting your task, please check whether any general remarks have been added to it in the review section. I will put individualized feedback on your ticket, but then aggregate the review in the pages below.
 
 [01. Installation and Setup](https://github.com/alptium/valentina.cupac/wiki/01.-Installation-and-Setup)
 
